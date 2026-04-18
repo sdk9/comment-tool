@@ -80,6 +80,10 @@ dist\CommentTool.exe
 
 This repository was also verified from Linux with a local packaged build at `dist/CommentTool`. A real Windows `.exe` should be built on Windows because PyInstaller targets the current operating system.
 
+## Prebuilt launcher in this repository
+
+A prebuilt Windows launcher is included at `dist/CommentTool.exe` so you can download and run it directly on Windows without packaging it yourself.
+
 ## How to use
 
 1. Open the app.
